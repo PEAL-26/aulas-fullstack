@@ -1,0 +1,38 @@
+GET http://localhost:3001/tarefas
+
+###
+POST http://localhost:3001/tarefas
+Content-Type: application/json
+
+{
+  "descricao": "Tarefa 4",
+  "data": "2026-02-18",
+  "concluida": true
+}
+
+###
+PUT http://localhost:3001/tarefas/1
+Content-Type: application/json
+
+{
+  "descricao": "Tarefa alterada",
+  "data": "2026-02-20",
+  "concluida": false
+}
+
+### 
+DELETE http://localhost:3001/tarefas/2
+
+
+###
+GET http://localhost:3001/usuarios
+
+###
+POST http://localhost:3001/usuarios
+Content-Type: application/json
+
+{
+  "nome": "Pedro Lopes",
+  "email": "pedro4@email.com' OR email != '",
+  "senha": "123456"
+}

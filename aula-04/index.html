@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        // ESTRUTURA DE DADOS
+        console.log("============================Estrutura de dados============================")
+        const listaDeCompras = ["Arroz", "Feijão", "Massa"]
+
+        listaDeCompras.push("Tomate")
+        listaDeCompras.push({ nome: "Tomate" })
+
+        console.log(listaDeCompras[0].nome)
+        console.log(listaDeCompras.length)
+        console.log(listaDeCompras[3])
+
+        const aluno = { nome: "Maria", idade: 10, }
+
+        console.log(aluno['nome'])
+        console.log(aluno.idade)
+
+
+        //const chave = prompt("Acesse uma das propriedades:(nome, idade) ")
+        //console.log(aluno[chave])
+
+
+        const alunos = [
+            { nome: "João", idade: 10 },
+            { nome: "Maria", idade: 12 }
+        ]
+
+        console.log(alunos[0].nome)
+        console.log(alunos[0]['idade'])
+
+        console.log(alunos)
+
+        alunos.push({ nome: "Outro akuno", idade: 5 })
+
+        console.log(alunos)
+
+        // FUNÇÔES
+        console.log("============================FUNÇÔES============================")
+
+        function mostarMensagem(nome) {
+            console.log('Olá mundo!', nome)
+        }
+
+        mostarMensagem("Pedro");
+        mostarMensagem();
+
+
+        function outraFuncao() {
+            console.log("Chamando outra função dentro desta função:")
+            mostarMensagem();
+        }
+
+        outraFuncao()
+
+        function somar(n1, n2) {
+            const som = n1 + n2
+
+            return som
+        }
+
+        const somatorio = somar(1, 1)
+
+        console.log(somatorio)
+        console.log(mostarMensagem('João'))
+
+    </script>
+</body>
+
+</html>

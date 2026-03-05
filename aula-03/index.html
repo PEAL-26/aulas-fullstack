@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+
+        console.log(1)
+        console.log(2)
+        console.log(3)
+        console.log(4)
+        console.log(5)
+        console.log(6)
+        console.log(7)
+        console.log(8)
+        console.log(9)
+        console.log(10)
+
+        console.log("===============FOR=======================")
+        for (let contador = 1; contador <= 10; contador = contador + 1) {
+            console.log(contador)
+        }
+
+
+        for (let contador = 1; contador <= 1; contador = contador + 1) {
+            // const nome = prompt(`Insira o nome ${contador}:`)
+            //console.log(nome)
+        }
+
+        console.log("===============WHILE=======================")
+
+        let contador = 1
+        while (contador <= 10) {
+            contador = contador + 1
+            console.log(contador)
+        }
+
+        let nome = ''
+        // while (nome !== "Sair") {
+        // nome = prompt("Insira um nome")
+        // console.log(nome)
+        //}
+
+        // nome = "Sair"
+        // do {
+        //     nome = prompt("Insira um nome")
+        //     console.log(nome)
+        // }while(nome !== "Sair")
+
+        console.log("===============MAP=======================")
+        const numeros = [10, 22, 30, 49, 5]
+        let total = 0
+        for (let i = 0; i <= 4; i++) {
+            console.log(numeros[i])
+            total = total + numeros[i]
+            console.log("total", total)
+        }
+
+        let total2 = 0
+        let totalMap = numeros.map((numero) => {
+            total2 = total2 + numero
+            return total2
+        })
+
+        const listVeiculos = [
+            { nome: "Nome 1", preco: 1000 },
+            { nome: "Nome 2", preco: 2000 },
+        ]
+
+        console.log(listVeiculos.map((data) => `<div>
+            <p>Nome ${data.nome}</p>
+            <p>Preço ${data.preco}</p>
+        </div>`))
+
+        for (let i = 0; i <= 1; i++) {
+            console.log(`<div>
+            <p>Nome ${listVeiculos[i].nome}</p>
+            <p>Preço ${listVeiculos[i].preco}</p>
+        </div>`)
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
